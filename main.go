@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2017, 2018
+// SPDX-License-Identifier: MIT
+
 package main
 
 import (
