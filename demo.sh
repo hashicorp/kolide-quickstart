@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright IBM Corp. 2017, 2018
+# SPDX-License-Identifier: MIT
+
 
 function print_etc_hosts_instructions() {
     CN=$1
